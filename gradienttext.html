@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gradient Text</title>
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background: rgb(2, 0, 0);
+        }
+
+        h1{
+            font-size: 50px;
+            background: linear-gradient(90deg,
+            #B6F500, #FF6363, #4ED7F1,
+             #72BF78, #FF9D3D);
+            background-size: 400%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: 
+            transparent;
+            animation: move-gradient 5s 
+            linear infinite;
+        }
+
+        @keyframes move-gradient{
+            0% {background-position: 0% 50%;}
+            100%{background-position: 100%;}
+        }
+    </style>
+</head>
+<body>
+    <h1>🖥Learn Coding With Ease🖥</h1>
+</body>
+</html>
